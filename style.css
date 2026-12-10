@@ -1,0 +1,92 @@
+body {
+    font-family: sans-serif;
+}
+header  {
+    border: 3px solid hotpink;
+    border-radius: 13px;
+    padding: 10px;
+    
+}
+header a {
+    background-color: hotpink;
+    color: white;
+    text-decoration: hotpink;
+    
+}
+header b {
+    color: hotpink
+}
+h1 {
+    text-align: center;
+    color: hotpink;
+    border-radius: 10px;
+    padding: 5px;
+    border: 5px solid hotpink
+}
+footer {
+    background-color: white;
+}
+footer p {
+    background-color: lightpink;
+    color: white
+    
+}
+footer img {
+    text-align: right;
+}
+header p {
+    color: hotpink
+}
+header option {
+    border: 2px solid pink;
+    color: hotpink
+
+}
+header select {
+ color: hotpink;
+ border: 2px solid hotpink
+}
+hav a  {
+    color: lightpink;
+    text-decoration: none;
+}
+.product {
+    border: 2px solid hotpink;
+    border-radius: 10px;
+    padding: 3px;
+    background-color: lightpink;
+    color: DeepPink
+}
+.voda {
+    border-radius: 10px;
+    border: 3px solid hotpink;
+    margin: 2px;
+    background-color: deeppink;
+    color: white
+}
+.h2o {
+    border-radius: 10px;
+    border: 3px solid hotpink;
+    margin: 2px;
+    background-color: deeppink;
+    color: white
+}
+.abcdefg {
+    border-radius: 10px;
+    border: 3px solid hotpink;
+    margin: 2px;
+    background-color: deeppink;
+    color: white
+}
+.podarok {
+    border: 3px solid red;
+    margin: 5px;
+    border-radius: 10px;
+}
+.kontakti {
+    color: red;
+    border: 4px solid red;
+    border-radius: 10px;
+    padding: 10px;
+
+}
